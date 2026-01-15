@@ -24,6 +24,17 @@ credentials.*
 *.key
 *.pem
 
+# Backups, logs, archives, and large artifacts
+backups/
+logs/
+*.tar.gz
+*.tgz
+*.zip
+*.sqlite3
+*.db
+*.log
+*.bak
+
 # OS & editor files
 .DS_Store
 Thumbs.db
@@ -35,24 +46,9 @@ Thumbs.db
 .idea/
 *.iml
 
-# Databases
-*.sqlite3
-*.db
-
-# Test / coverage
-htmlcov/
-.coverage
-.coverage.*
-.pytest_cache/
-
-# Build / packaging
-dist/
-build/
-*.egg-info/
-.eggs/
+# Node
+node_modules/
 
 # Misc
-*.log
-*.bak
 *.tmp
-node_modules/
+*.cache
