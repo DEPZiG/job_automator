@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.python-version
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+.ENV/
+venv.bak/
+pip-wheel-metadata/
+
+# Environment / secret files
+.env
+.env.*
+.env.local
+.env.production
+secrets.*
+credentials.*
+*.key
+*.pem
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Databases
+*.sqlite3
+*.db
+
+# Test / coverage
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+
+# Build / packaging
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Misc
+*.log
+*.bak
+*.tmp
+node_modules/
