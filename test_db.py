@@ -12,4 +12,3 @@ supabase = create_client(url, key)
 response = supabase.table("job_leads").select("*").execute()
 print("Successfully connected to Supabase!")
 print(f"Current rows in DB: {len(response.data)}")
-

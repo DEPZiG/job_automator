@@ -98,7 +98,7 @@ def save_keywords_to_supabase(candidate_name: str, keywords: str):
     if not url or not key:
         logging.error("SUPABASE_URL or SUPABASE_KEY not found in .env file.")
         raise ValueError("❌ SUPABASE_URL or SUPABASE_KEY not found in .env file.")
-    
+
     supabase: Client = create_client(url, key)
     logging.info("Connected to Supabase client.")
 
@@ -106,7 +106,7 @@ def save_keywords_to_supabase(candidate_name: str, keywords: str):
         "candidate_name": candidate_name,
         "keywords": keywords
     }
-    
+
     response = supabase.table("resume_keywords").insert(data).execute()
     logging.info(f"Inserted keywords into Supabase for {candidate_name}. Response: {response}")
     print("✅ Keywords inserted into Supabase:", response)
@@ -118,11 +118,11 @@ if __name__ == "__main__":
     try:
         pdf_path = "/home/keizan/job-automator/Deepak_resume.pdf"
         candidate_name = "Deepak Regimon"
-        
+
         resume_text = extract_text_from_pdf(pdf_path)
         keywords = extract_keywords(resume_text)
         save_keywords_to_supabase(candidate_name, keywords)
-        
+
         logging.info("Workflow completed successfully.")
     except Exception as e:
         logging.error(f"Workflow failed: {e}")
